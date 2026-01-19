@@ -1,4 +1,4 @@
-## 📊 Oil and Gas Performance Dashboard (Tableau)
+## 📊 Oil & Gas Performance Analytics Dashboard
 
 ### Overview
 
