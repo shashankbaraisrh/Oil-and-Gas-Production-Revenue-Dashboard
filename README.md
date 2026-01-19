@@ -1,74 +1,63 @@
-📊 Oil and Gas Performance Dashboard (Tableau)
-Overview
+## 📊 Oil and Gas Performance Dashboard (Tableau)
 
-This project presents an interactive Tableau dashboard that analyzes the performance of the oil and gas industry over multiple decades.
-The analysis focuses on offshore operations, where oil and gas are extracted from the seabed using large industrial structures called platforms.
+### Overview
 
-An offshore platform is a fixed or floating structure in the sea that is used for drilling, production, and processing of oil and gas before it is transported to land.
+This project presents an interactive Tableau dashboard that explains how offshore oil and gas operations perform over time.
 
+Offshore operations refer to oil and gas extraction that takes place in the sea. Production is carried out using large industrial structures called platforms, which are responsible for drilling, processing, and transferring oil or gas to land.
 
+The dashboard focuses on turning complex operational data into clear and easy-to-understand insights.
 
-What the Dashboard Explains
+---
 
-How offshore oil and gas production changed over time
+### What the Dashboard Shows
 
-How revenue and profitability evolved with production trends
+- How offshore oil and gas production trends change over time  
+- How revenue and profitability behave across different periods  
+- How efficiently offshore platforms operate  
+- Performance differences between oil and gas operations  
+- Comparison of multiple offshore platforms in one view  
 
-How efficiently offshore platforms operated
+---
 
-Which platforms performed better compared to others
+### Offshore and Platform Explanation
 
-Differences in behavior between oil and gas operations
+Offshore means that oil and gas are extracted from beneath the ocean floor rather than on land.
 
+A platform is a large structure built in the sea that supports drilling equipment, workers, and pipelines. Each platform operates independently and its performance depends on production consistency and operational reliability.
 
+This dashboard helps simplify these concepts by visually connecting platform activity with overall business performance.
 
-Offshore Context (Simple Explanation)
+---
 
-Offshore means oil and gas extraction that takes place in the ocean, not on land
+### Key Strengths of the Dashboard
 
-Platforms are large engineered structures that house equipment, workers, and pipelines
+- Clear and simple visual storytelling  
+- Business-focused insights instead of technical complexity  
+- Easy comparison between oil and gas operations  
+- Interactive design for quick understanding  
 
-Each platform produces oil or gas and has operational time and downtime
+---
 
-Performance depends on production capacity, reliability, and operational efficiency
+### Skills Demonstrated
 
-This dashboard helps translate these complex offshore operations into clear and understandable insights.
+- Tableau dashboard development  
+- KPI creation and comparison  
+- Trend and time-based analysis  
+- Operational performance analysis  
+- Business-oriented data visualization  
 
+---
 
+### Tools Used
 
+- Tableau Desktop  
+- Calculated fields  
+- Filters and interactivity  
 
-Key Strengths of the Project
+---
 
-Strong focus on clarity and storytelling
+### Author
 
-Business-oriented insights rather than technical complexity
+**Shashank Barai**  
 
-Clean and intuitive dashboard layout
-
-Effective comparison between oil and gas operations
-
-
-
-
-Skills Demonstrated
-
-Tableau dashboard development
-
-KPI design and performance comparison
-
-Trend and time-based analysis
-
-Operational performance analysis
-
-Visual storytelling for business audiences
-
-
-
-
-Tools Used
-
-Tableau Desktop
-
-Calculated fields and filters
-
-Interactive charts and maps
